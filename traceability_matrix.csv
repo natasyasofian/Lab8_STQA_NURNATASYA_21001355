@@ -1,0 +1,9 @@
+﻿Risk ID,Risk area,Linked test case IDs,Coverage count
+R1,"Users can view, edit or delete another user's tasks",TC-L1-007; TC-L1-008; TC-L1-009; TC-L5-002; TC-L5-003; TC-L5-004; TC-L6-001; TC-L6-005; TC-L6-006; TC-L6-007; TC-L6-010; TC-L6-012,12
+R2,SQL injection or unsafe search input,TC-L1-010; TC-L1-011; TC-L2-010; TC-L4-006; TC-L4-007; TC-L5-005; TC-L5-010; TC-L6-009; TC-ADD-006,9
+R3,"Invalid input accepted (title, date, JSON and required fields)",TC-L1-006; TC-L2-001; TC-L2-002; TC-L2-003; TC-L2-004; TC-L2-005; TC-L2-006; TC-L2-007; TC-L2-008; TC-L2-009; TC-L2-011; TC-L4-001; TC-L4-002; TC-L4-003; TC-L4-004; TC-L4-005; TC-L4-010; TC-L5-007; TC-L6-002; TC-L6-003; TC-L6-008; TC-L6-011,22
+R4,Failures under concurrent load / SQLite database locks,TC-L5-008; TC-ADD-001; TC-ADD-002; TC-ADD-003,4
+R5,"Weak registration, password or session handling",TC-L1-001; TC-L1-002; TC-L1-003; TC-L1-004; TC-L1-005; TC-L1-012; TC-L2-012; TC-L4-008; TC-L4-009; TC-L5-001; TC-L5-006; TC-L5-009; TC-L6-004; TC-ADD-004,14
+R6,Layout issues in browsers or screen sizes outside primary target,TC-ADD-005,1
+R7,Test environment or database is unavailable/unstable,,0
+R8,Test effort underestimated; retest/regression omitted,,0

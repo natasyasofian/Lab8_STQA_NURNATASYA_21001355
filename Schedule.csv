@@ -1,0 +1,7 @@
+﻿Task,Start Date,End Date,Owner,Estimate Hours,Deliverable
+Planning and risk analysis,2026-12-07,2026-12-07,Student / Tester,6.3,"Scope, risk register and approved plan"
+Test case design and review,2026-12-08,2026-12-10,Student / Tester,19.0,"Test cases from Labs 1, 2, 4, 5 and 6 reviewed"
+Environment and test data setup,2026-12-11,2026-12-11,Student / Tester,4.5,"Build, database, accounts and test data ready"
+Execution cycle 1,2026-12-12,2026-12-13,Student / Tester,12.7,Record actual results and defects
+Defect retest and regression cycle 2,2026-12-14,2026-12-14,Student / Tester,8.5,Retest fixes and run regression cases
+Reporting and closure,2026-12-15,2026-12-15,Student / Tester,3.2,"Final metrics, open risks and closure report"
